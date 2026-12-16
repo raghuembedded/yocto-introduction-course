@@ -1,0 +1,44 @@
+Script started on 2026-12-16 20:03:53+05:30 [COMMAND="qemu-system-aarch64 -M raspi4b -kernel u-boot/build/u-boot.bin -dtb u-boot/build/arch/arm/dts/bcm2711-rpi-4-b.dtb -drive file=/tmp/rpi4-sd.img,if=sd,format=raw -display none -serial null -serial stdio" TERM="xterm-256color" TTY="/dev/pts/0" COLUMNS="230" LINES="49"]
+qemu-system-aarch64: warning: bcm2711 dtc: brcm,bcm2711-pcie has been disabled!
+qemu-system-aarch64: warning: bcm2711 dtc: brcm,bcm2711-rng200 has been disabled!
+qemu-system-aarch64: warning: bcm2711 dtc: brcm,bcm2711-thermal has been disabled!
+qemu-system-aarch64: warning: bcm2711 dtc: brcm,bcm2711-genet-v5 has been disabled!
+
+
+U-Boot 2026.07 (Dec 15 2026 - 20:16:29 +0530)
+
+DRAM:  960 MiB
+RPI 4 Model B (0xb03115)
+Core:  174 devices, 15 uclasses, devicetree: board
+MMC:   mmc@7e300000: 0, mmc@7e340000: 1
+Loading Environment from FAT... Unable to read "uboot.env" from mmc0:1... 
+In:    serial,usbkbd
+Out:   serial,vidconsole
+Err:   serial,vidconsole
+Net:   No ethernet found.
+[?25h
+starting USB...
+No USB controllers found
+       scanning usb for storage devices... 0 Storage Device(s) found
+[2KHit any key to stop autoboot: 2[2KHit any key to stop autoboot: 0
+U-Boot> version
+U-Boot 2026.07 (Dec 15 2026 - 20:16:29 +0530)
+
+aarch64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+GNU ld (GNU Binutils for Ubuntu) 2.46
+U-Boot> mmc info
+Device: mmc@7e300000
+Manufacturer ID: aa
+OEM: 5859
+Name: QEMU!
+Bus Speed: 50000000
+Mode: SD High Speed (50MHz)
+Rd Block Len: 512
+SD version 3.0
+High Capacity: No
+Capacity: 64 MiB
+Bus Width: 4-bit
+Erase Group Size: 512 Bytes
+U-Boot> xxqemu-system-aarch64: terminating on signal 2
+
+Script done on 2026-12-16 20:04:08+05:30 [COMMAND_EXIT_CODE="0"]
